@@ -10,9 +10,7 @@ ShowList reads venue event pages, lists every upcoming show soonest-first, and c
 - link each show to its **ticket page**;
 - **email you the list every week**.
 
-It comes with 17 Boston-area venues built in. Remove them all with one click and add your own: any page that lists a venue's shows, such as a venue's events page or a bostonshows.org venue page.
-
-Free for anyone to use, change and share, no credit needed (see [UNLICENSE](UNLICENSE)).
+Free for anyone to use, change and share, no credit needed.
 
 ---
 
@@ -44,24 +42,6 @@ A Windows app that reads venue websites and lists their upcoming shows, venue by
 ## Built-in venues
 
 | Venue | Page that is read |
-|---|---|
-| Brighton Music Hall | bostonshows.org/venues/brighton-music-hall.html |
-| MGM Music Hall at Fenway | bostonshows.org/venues/mgm-music-hall.html |
-| Roadrunner | bostonshows.org/venues/roadrunner.html |
-| The Middle East | mideastclub.com, every room except Sonia, with the room shown in Notes |
-| Sonia | mideastclub.com/sonia |
-| Crystal Ballroom | bostonshows.org/venues/crystal-ballroom.html |
-| The Sinclair | bostonshows.org/venues/the-sinclair.html |
-| O'Brien's Pub | bostonshows.org/venues/obriens-pub.html |
-| Paradise Rock Club | bostonshows.org/venues/paradise-rock-club.html |
-| Arts at the Armory | bostonshows.org/venues/arts-at-the-armory.html |
-| Deep Cuts | bostonshows.org/venues/deep-cuts.html |
-| House of Blues | bostonshows.org/venues/house-of-blues.html |
-| Leader Bank Pavilion | bostonshows.org/venues/leader-bank-pavilion.html |
-| Rockwell | bostonshows.org/venues/the-rockwell.html |
-| Royale | bostonshows.org/venues/royale.html |
-| Suffolk Downs | bostonshows.org/venues/suffolk-downs.html |
-| Warehouse XI | bostonshows.org/venues/warehouse-xi.html |
 
 **After installing a new version,** ShowList rescans every venue the first time it opens, so new features show up straight away. Built-in venue addresses you haven't changed are updated automatically.
 
